@@ -1,0 +1,1 @@
+![](https://github.com/Chistyakov-AY/images/blob/main/ER_test_guru.png?raw=true)
